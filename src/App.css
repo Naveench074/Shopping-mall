@@ -1,0 +1,162 @@
+
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(247, 219, 183);
+}
+.Headersection{
+  display: flex;
+  justify-content: space-around;
+  background-color: rgb(251, 251, 251);
+  text-align: center;
+  color: rgb(0, 0, 0);
+  
+}
+.center ul li{
+  display: inline-flex;
+  list-style: none;
+  margin: 0px 10px;
+
+
+
+}
+.right{
+  flex: 2px;
+  display: flex;
+  justify-content: space-around;
+  padding: 2px;
+}
+.left{
+  flex: 2px;
+  padding-top: 5px;
+
+}
+.center{
+  flex: 2px;
+  padding-top: 5px;
+
+
+}
+.search {
+  flex: 2px;
+  padding-top: 5px;
+}
+.search input{
+  width: 250px;
+  padding-top: 8px;
+  border-radius: 10px;
+}
+.cart{
+  font-size: 30px;
+}
+.bannersection{
+  margin: 5px 0px;
+}
+.bannerbox img{
+  width: 100%;
+  height: 500px;
+}
+
+.menimages img{
+  width: 200px;
+  height: 200px;
+  margin: 2px;
+}
+.menimages{
+  display: flex;
+  margin: 4px;
+  justify-content: space-between;
+}
+.laidesimages img{
+  width: 200px;
+  height: 250px;
+  margin: 2px;
+}
+.laidesimages{
+  display: flex;
+  margin: 4px;
+  justify-content: space-between;
+}
+.collectionsection h2{
+text-align: center;
+font-size: 50px;
+
+}
+.womancollection h2{
+  text-align: center;
+  font-size: 50px;
+}
+.beautyimage img{
+  width: 200px;
+  height: 250px;
+  margin: 2px;
+}
+.beautypro h2{
+  text-align: center;
+  font-size: 50px;
+}
+.beautyimage{
+    display: flex;
+  margin: 4px;
+  justify-content: space-between;
+}
+.footersection{
+  display: flex;
+}
+.customerservice {
+ width: 25%;
+ margin: 20px;
+ padding: 10px;
+}
+.customerservice h2{
+  padding: 40px 0px;
+}
+.services h4{
+   margin: 6px 0px;
+   padding: 10px 0px ;
+}
+.storelocation{
+  width: 25%;
+ margin: 20px;
+ padding: 10px;
+}
+.store h2{
+  padding: 40px 0px;
+}
+.location h4{
+     margin: 6px 0px;
+   padding: 10px 0px ;
+}
+.about{
+  width: 25%;
+ margin: 20px;
+ padding: 10px;
+}
+.aboutus h2{
+  padding: 40px 0px;
+}
+.us h4{
+     margin: 6px 0px;
+   padding: 10px 0px ;
+}
+.followsus{
+   width: 25%;
+ margin: 20px;
+ padding: 10px;
+}
+.follow h2{
+  padding: 40px 0px;
+}
+.fus{
+   margin: 6px 0px;
+   padding: 10px 0px ;
+   font-size: 40px;
+}
+.price {
+  display: flex;
+   display: flex;
+  margin: 4px;
+  justify-content: space-between;
+}
